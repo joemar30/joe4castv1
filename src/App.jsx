@@ -12,6 +12,7 @@
 
 import { Suspense, lazy, useEffect, useLayoutEffect } from 'react';
 import { Routes, Route, useNavigate, useLocation, Navigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { useAuth } from '@/context/AuthContext';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -270,6 +271,9 @@ const App = () => {
         {/* Global Error Notifications */}
         <ErrorToast />
       </UserMoviesProvider>
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </>
   );
 };
